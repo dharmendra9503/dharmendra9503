@@ -22,7 +22,7 @@ $ cat about.md
 <li>Full-stack work on core features across <strong><a href="https://micole.net" target="_blank">Micole</a></strong>, <strong><a href="https://educadvisor.com/co" target="_blank">Educadvisor</a></strong> and <strong><a href="https://ischooladvisor.com" target="_blank">International School Advisor</a></strong></li>
 <li>Laravel APIs, React-based modules in the admin panel and school dashboards, and Stripe, SendGrid &amp; Google Maps integrations</li>
 <li>Built modules end to end on my own, such as <strong>EduPulse</strong> (AI-moderated reviews) and the blog system</li>
-<li>Stack: <code>PHP</code> · <code>Laravel</code> · <code>Blade</code> · <code>React</code> · <code>Node</code> · <code>JavaScript</code> · <code>Tailwind CSS</code> · <code>MySQL</code> · <code>Docker</code></li>
+<li>Stack: <code>PHP</code> · <code>Laravel</code> · <code>Blade</code> · <code>React</code> · <code>JavaScript</code> · <code>Tailwind CSS</code> · <code>MySQL</code> · <code>Docker</code></li>
 </ul>
 
 <p>🚀&nbsp; Outside of work I design, build and run <strong><a href="https://ripero.in" target="_blank">Ripero</a></strong> - a multi-tenant SaaS for device repair shops in India. It handles repair jobs, GST invoices, payments, staff roles and <strong>automatic WhatsApp updates</strong>, with each shop on its own subdomain or domain. <strong>Live with 2 pilot shops.</strong></p>
